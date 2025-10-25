@@ -1,0 +1,22 @@
+<div class="add-container">
+  <h2>Añadir nuevo post</h2>
+
+  <form (ngSubmit)="addPost()" #postForm="ngForm" class="form">
+    <mat-form-field appearance="outline">
+      <mat-label>Título</mat-label>
+      <input matInput [(ngModel)]="newPost.title" name="title" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Descripción</mat-label>
+      <textarea matInput [(ngModel)]="newPost.description" name="description" required></textarea>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>URL de imagen</mat-label>
+      <input matInput [(ngModel)]="newPost.imageUrl" name="imageUrl" required />
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">Guardar</button>
+  </form>
+</div>

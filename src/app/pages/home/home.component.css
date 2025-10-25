@@ -1,0 +1,24 @@
+.posts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.post-card {
+  background-color: #ffffff; /* blanco */
+  color: #333; /* texto oscuro */
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.post-card h3 {
+  color: #007bff; /* celeste o azul */
+}
+
+
+.post-card:hover {
+  transform: scale(1.03);
+}
